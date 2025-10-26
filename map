@@ -1,0 +1,11 @@
+project/
+├── app/
+│   ├── models.py         # SQLAlchemy модели
+│   ├── crud.py           # CRUD-операции
+│   ├── database.py       # Подключение к БД
+│   ├── cli.py            # CLI-интерфейс
+│   └── main.py           # Точка входа
+├── Dockerfile
+├── docker-compose.yml
+├── requirements.txt
+└── README.md
